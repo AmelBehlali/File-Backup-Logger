@@ -1,0 +1,3 @@
+2026-06-12 18:09:42,221 - INFO - Backup successful | Source: C:\Users\az03853\Desktop\teste | Destination: C:\Users\az03853\Desktop\teste\backup_2026-06-12_18-09-42 | Files: 32 | Duration: 0.06s
+2026-06-12 18:10:59,528 - INFO - Backup successful | Source: C:\Users\az03853\Desktop\teste | Destination: C:\Users\az03853\Desktop\test2\backup_2026-06-12_18-10-59 | Files: 32 | Duration: 0.09s
+2026-06-12 18:11:17,551 - INFO - Backup successful | Source: C:\Users\az03853\Desktop\teste | Destination: C:\Users\az03853\Desktop\test2\backup_2026-06-12_18-11-17.zip | Files: 32 | Duration: 0.19s

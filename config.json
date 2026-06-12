@@ -1,0 +1,5 @@
+
+{
+    "default_backup_type": "copy",
+    "backup_folder_name": "Backups"
+}
